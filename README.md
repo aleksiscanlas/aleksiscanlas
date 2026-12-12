@@ -10,9 +10,9 @@ I enjoy building software across different environments: from web applications a
 - **AI integration**, such as chatbots
 - **Embedded software** for products such as printers
 
-## Currently
+## Now building
 
-Working on new projects. I'll share them here as they're ready.
+I'm building my next projects in web and AI, and publishing them here. Have an idea worth building? [Let's talk](https://www.linkedin.com/in/aleksis-canlas/).
 
 ## Find me
 
